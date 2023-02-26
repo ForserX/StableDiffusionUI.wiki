@@ -1,4 +1,4 @@
-After downloading the application, you need to select a working environment.
+After downloading the application, you need to download [python 3.10](https://www.python.org/downloads/release/python-3100/) and select a working environment.
 
 ![image](https://user-images.githubusercontent.com/13867290/221407236-0b383487-6b9f-4cc4-8bea-b4f2c7473e32.png)
 * Diffusers (CPU)
