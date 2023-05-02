@@ -41,3 +41,12 @@ All models are forcibly optimized in float16 so that you have enough VRAM to use
 2. Click "From Image"
 3. Set denoising value
 4. Click "Make!" button
+
+## Inpaint 
+1. Execute from "Text to Image" items 1-4
+![image](https://user-images.githubusercontent.com/13867290/235601555-2db2cec6-6ddc-45d2-a2d9-1221e8be8712.png)
+2. Click "From Image"
+3. (Optional) Set denoising value
+4. Make mask (Paint, Paint.NET, Photoshop, Gimp, etc...)
+5. Drop mask to mask box (*.png file)
+6. Click "Make!" button
