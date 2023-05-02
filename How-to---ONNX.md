@@ -36,17 +36,41 @@ All models are forcibly optimized in float16 so that you have enough VRAM to use
 5. Click "Make!" button
 
 ## Image to Image
-1. Execute from "Text to Image" items 1-4
+1. Execute from "[Text to Image](https://github.com/ForserX/StableDiffusionUI/wiki/How-to---ONNX#text-to-image)" items 1-4
 ![image](https://user-images.githubusercontent.com/13867290/235600723-2faecb3f-475e-4b8d-be67-9d9b581bfc45.png)
 2. Click "From Image"
 3. Set denoising value
 4. Click "Make!" button
 
 ## Inpaint 
-1. Execute from "Text to Image" items 1-4
+1. Execute from "[Text to Image](https://github.com/ForserX/StableDiffusionUI/wiki/How-to---ONNX#text-to-image)" items 1-4
 ![image](https://user-images.githubusercontent.com/13867290/235601555-2db2cec6-6ddc-45d2-a2d9-1221e8be8712.png)
 2. Click "From Image"
 3. (Optional) Set denoising value
 4. Make mask (Paint, Paint.NET, Photoshop, Gimp, etc...)
 5. Drop mask to mask box (*.png file)
 6. Click "Make!" button
+
+## Pix2Pix
+1. Execute from "[Text to Image](https://github.com/ForserX/StableDiffusionUI/wiki/How-to---ONNX#text-to-image)" items 1-4
+![image](https://user-images.githubusercontent.com/13867290/235602826-a84d07f1-e6df-4fd5-b841-e59f81978ed1.png)
+2. Click "From Image"
+3. (Optional) Set denoising value
+4. Enable "Pix2Pix"
+5. Click "Make!" button
+
+## ControlNet
+1. Execute from "[Text to Image](https://github.com/ForserX/StableDiffusionUI/wiki/How-to---ONNX#text-to-image)" items 1-4
+![image](https://user-images.githubusercontent.com/13867290/235603723-53667f4f-7b5e-4790-abbe-f0872208329c.png)
+2. Enable ControlNet
+3. Set mode
+4. Set input pictures
+* Face: models/OpenFaces
+* Pose: models/OpenPose
+* Other: models/controlnet/gen/(mode name)
+
+### Generation preset 
+![image](https://user-images.githubusercontent.com/13867290/235604119-b0aeab50-22c0-4c66-8f34-a0c7334771e2.png)
+1. Load image
+2. Set preset type
+3. Make preset 
