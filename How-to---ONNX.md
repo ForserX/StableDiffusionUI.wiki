@@ -22,7 +22,7 @@ Before starting the generation, it is necessary to convert from the original mod
 | vae_decoder       | Default model VAE   |
 | vae_encoder       | Default model VAE   |
 | model_index.json  | Base model info     |
-| logo.(png/jpg)    | Optional: Preview pick |
+| logo.(png/jpg)    |Optional: Preview pic|
 
 All models are forcibly optimized in float16 so that you have enough VRAM to use Textual Inversion/LoRA/LyCORIS/etc...
 
