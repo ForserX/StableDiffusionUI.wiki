@@ -74,3 +74,26 @@ All models are forcibly optimized in float16 so that you have enough VRAM to use
 1. Load image
 2. Set preset type
 3. Make preset 
+
+# Model Extension
+## LoRA/LyCORIS
+**LoRA** - Low-Rank Adaptation of Large Language Models
+**LyCORIS** - Lora beYond Conventional methods, Other Rank adaptation Implementations for Stable diffusion.
+### Supported formats
+| Name    | Format            |
+|---------|-------------------|
+| LoRA    | 1x1               |
+|         | 3x3               |
+|         | 3x3 + int alpha   |
+| LyCORIS | Conventional LoRA |
+|         | LoHA              |
+### Use
+1. Drop your .safetensors file to models/lora/
+* (Optional) You can make subdirectory
+
+![image](https://user-images.githubusercontent.com/13867290/235980538-b869e3d5-29dd-483e-ae98-9a213011678c.png)
+
+2. Select subdirectory
+3. Select LoRA model
+4. Set LoRA apply weight
+5. Click "Apply"
