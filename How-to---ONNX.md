@@ -83,6 +83,7 @@ All models are forcibly optimized in float16 so that you have enough VRAM to use
 | Name    | Format            |
 |---------|-------------------|
 | LoRA    | 1x1               |
+|         | 1x1 + int alpha   |
 |         | 3x3               |
 |         | 3x3 + int alpha   |
 | LyCORIS | Conventional LoRA |
