@@ -107,7 +107,9 @@ All models are forcibly optimized in float16 so that you have enough VRAM to use
 
 ### Use
 1. Drop your *.pt/*.safetensors file to models/
+
 ![image](https://user-images.githubusercontent.com/13867290/236198082-c3557579-63a0-4255-b18d-ac7801ca415d.png)
+
 2. Select your file 
 3. Set TI weight (1-200)
 4. Apply tag to prompt 
